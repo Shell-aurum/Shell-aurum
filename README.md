@@ -150,7 +150,7 @@ AVL tree index (O(log n) search) · custom hash table · weighted similarity gra
 
 ## ✦ GitHub at a Glance
 
-<div align="center">\n<img src="./profile-summary-card-output/midnight-blue/0-profile-details.svg" width="49%"/>\n<img src="./profile-summary-card-output/midnight-blue/2-most-commit-language.svg" width="49%"/>\n</div>\n\n<div align="center">
+<div align="center">\n<img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="49%"/>\n<img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" width="49%"/>\n</div>\n\n<div align="center">
 
 ![Followers](https://img.shields.io/github/followers/Shell-aurum?style=for-the-badge&logo=github&logoColor=14B8A6&labelColor=0F172A&color=14B8A6)
 ![Repos](https://img.shields.io/badge/Public_Repos-7-14B8A6?style=for-the-badge&logo=bookstack&logoColor=14B8A6&labelColor=0F172A)
