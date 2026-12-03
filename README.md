@@ -1,165 +1,146 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Arsum%20Ullah&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%7C%20Machine%20Learning%20%7C%20Explainable%20AI%20%7C%20RAG&descAlignY=60&descSize=17" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:14B8A6&height=230&section=header&text=Arsum%20Ullah&fontSize=58&fontColor=F8FAFC&fontAlignY=36&desc=Data%20Science%20·%20Machine%20Learning%20·%20Explainable%20AI%20·%20RAG&descAlignY=58&descSize=17&descColor=CBD5E1" width="100%"/>
 
 <a href="https://github.com/Shell-aurum">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=750&lines=Data+Science+student+%40+FAST+NUCES+Islamabad;Building+explainable+ML+%26+RAG+systems+%F0%9F%A4%96;Lab+Demonstrator+for+Data+Structures+%26+Algorithms+%E2%9A%A1;Turning+messy+data+into+trustworthy+decisions+%F0%9F%93%8A" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=14B8A6&center=true&vCenter=true&width=720&lines=Data+Science+student+%40+FAST+NUCES+Islamabad;Building+explainable+ML+%26+RAG+systems;Lab+Demonstrator%2C+Data+Structures+%26+Algorithms;Turning+messy+data+into+trustworthy+decisions" alt="Typing SVG" />
 </a>
 
-<br/>
+<br/><br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Shell-aurum&label=Profile%20Views&color=0e75b6&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/Shell-aurum?style=for-the-badge&logo=github&color=2c5364)
-![Repos](https://img.shields.io/badge/Public%20Repos-7-00d4ff?style=for-the-badge&logo=git&logoColor=white)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0F172A?style=for-the-badge&logo=linkedin&logoColor=14B8A6&labelColor=0F172A)](https://www.linkedin.com/in/arsum-ullah-a11245292/)
+[![Email](https://img.shields.io/badge/Email-ullaharsum%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=14B8A6&labelColor=0F172A)](mailto:ullaharsum@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Shell--aurum-0F172A?style=for-the-badge&logo=github&logoColor=14B8A6&labelColor=0F172A)](https://github.com/Shell-aurum)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## ✦ About
 
 ```python
 class ArsumUllah:
-    def __init__(self):
-        self.degree   = "B.S. Data Science, FAST NUCES Islamabad (2024-2028)"
-        self.job      = "Lab Demonstrator, Data Structures & Algorithms"
-        self.location = "Islamabad, Pakistan 🇵🇰"
-        self.focus    = ["Explainable AI", "Predictive Maintenance",
-                         "RAG & LLM Pipelines", "Applied Machine Learning"]
-        self.studying = "ML Specialization (DeepLearning.AI x Stanford)"
-        self.mindset  = "Audit the data before trusting the model"
-
-    def say_hi(self):
-        print("Open to internships, research & collaborations!")
+    degree   = "B.S. Data Science · FAST NUCES Islamabad (2024–2028)"
+    role     = "Lab Demonstrator · Data Structures & Algorithms"
+    location = "Islamabad, Pakistan"
+    focus    = ["Explainable AI", "Predictive Maintenance", "RAG & LLM Pipelines", "Applied ML"]
+    learning = "Machine Learning Specialization · DeepLearning.AI × Stanford"
+    mindset  = "Audit the data before trusting the model"
 ```
 
-- 🔬 Building **explainable ML** systems, validating SHAP/LIME explanations against known root causes
+- 🔬 Building **explainable ML** systems and validating SHAP / LIME explanations against known root causes
 - 🤖 Designing **RAG pipelines** with Gemini + Pinecone and self-hosted automation (n8n, Docker)
-- 🧑‍🏫 Teaching **30+ undergrads** trees, graphs, hash tables, DP and recursion in C++
-- 🐞 I debug my own results: finding leakage and label noise took one model from **0.527 → 0.836 PR-AUC**
+- 🧑‍🏫 Teaching **30+ undergraduates** trees, graphs, hash tables, DP and recursion in C++
+- 🐞 Found a leakage bug and label noise in my own model: **PR-AUC 0.527 → 0.836**
 
 ---
 
-## 🛠️ Tech Stack
+## ✦ Tech Stack
 
 <div align="center">
 
-**Languages**
+![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=14B8A6)
+![C++](https://img.shields.io/badge/C++-0F172A?style=flat-square&logo=cplusplus&logoColor=14B8A6)
+![SQL](https://img.shields.io/badge/SQL-0F172A?style=flat-square&logo=postgresql&logoColor=14B8A6)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-0F172A?style=flat-square&logo=pytorch&logoColor=14B8A6)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-0F172A?style=flat-square&logo=tensorflow&logoColor=14B8A6)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-0F172A?style=flat-square&logo=scikitlearn&logoColor=14B8A6)
+![LightGBM](https://img.shields.io/badge/LightGBM-0F172A?style=flat-square&logoColor=14B8A6)
+![XGBoost](https://img.shields.io/badge/XGBoost-0F172A?style=flat-square&logoColor=14B8A6)
+![SHAP](https://img.shields.io/badge/SHAP_·_LIME-0F172A?style=flat-square&logoColor=14B8A6)
+![LangChain](https://img.shields.io/badge/LangChain-0F172A?style=flat-square&logo=langchain&logoColor=14B8A6)
 
-**ML / AI**
+![Pandas](https://img.shields.io/badge/Pandas-0F172A?style=flat-square&logo=pandas&logoColor=14B8A6)
+![NumPy](https://img.shields.io/badge/NumPy-0F172A?style=flat-square&logo=numpy&logoColor=14B8A6)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-0F172A?style=flat-square&logoColor=14B8A6)
+![Seaborn](https://img.shields.io/badge/Seaborn-0F172A?style=flat-square&logoColor=14B8A6)
+![Jupyter](https://img.shields.io/badge/Jupyter-0F172A?style=flat-square&logo=jupyter&logoColor=14B8A6)
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![LightGBM](https://img.shields.io/badge/LightGBM-02A676?style=for-the-badge)
-![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-
-**Data & Analytics**
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
-**Tools & Platforms**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge)
-![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-0F172A?style=flat-square&logo=docker&logoColor=14B8A6)
+![n8n](https://img.shields.io/badge/n8n-0F172A?style=flat-square&logo=n8n&logoColor=14B8A6)
+![Pinecone](https://img.shields.io/badge/Pinecone-0F172A?style=flat-square&logoColor=14B8A6)
+![Gemini](https://img.shields.io/badge/Gemini_API-0F172A?style=flat-square&logo=googlegemini&logoColor=14B8A6)
+![Git](https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=14B8A6)
+![Figma](https://img.shields.io/badge/Figma-0F172A?style=flat-square&logo=figma&logoColor=14B8A6)
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+## ✦ Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 📡 [TeleXAI](https://github.com/Shell-aurum/TeleXAI)
+#### 📡 [TeleXAI](https://github.com/Shell-aurum/TeleXAI)
 **Explainable predictive maintenance for 5G networks**
 
-Synthetic 5G telemetry simulator (15 towers, 60 days, 21,600 rows) with four injected failure modes and known ground-truth causes.
+Synthetic telemetry simulator (15 towers · 60 days · 21,600 rows) with four injected failure modes and known ground-truth causes.
 
-- 🧬 **95 engineered** time-series features
-- 🏁 LightGBM vs XGBoost vs Random Forest, leakage-safe chronological split
-- 📈 **0.836 PR-AUC · 0.769 recall** (LightGBM)
-- 🔍 Found and fixed a leakage bug + label noise: PR-AUC **0.527 → 0.836**
-- 🧠 Validating **SHAP / LIME** explanations against injected root causes
+- 95 engineered time-series features
+- LightGBM vs XGBoost vs Random Forest, leakage-safe chronological split
+- **0.836 PR-AUC · 0.769 recall**
+- Fixed leakage + label noise: **0.527 → 0.836**
+- Validating SHAP / LIME against injected root causes
 
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
-![LightGBM](https://img.shields.io/badge/-LightGBM-02A676)
-![SHAP](https://img.shields.io/badge/-SHAP%20%7C%20LIME-blueviolet)
+`Python` `LightGBM` `XGBoost` `SHAP` `LIME`
 
 </td>
 <td width="50%" valign="top">
 
-### 🤖 Autonomous AI Content Pipeline
+#### 🤖 Autonomous AI Content Pipeline
 **Self-hosted RAG pipeline that curates & publishes tech content**
 
-End-to-end automation that curates, generates and publishes to LinkedIn and X on a schedule, with no manual curation.
+Curates, generates and publishes to LinkedIn and X on a schedule, with no manual curation.
 
-- 🐳 Self-hosted with **Docker + n8n**
-- 🧠 **RAG** with Gemini LLM + Pinecone vector DB
-- 🔄 Scheduled API integrations, fully orchestrated
+- Self-hosted with **Docker + n8n**
+- **RAG** with Gemini + Pinecone vector DB
+- Scheduled API integrations, end-to-end orchestration
 
-![n8n](https://img.shields.io/badge/-n8n-EA4B71?logo=n8n&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
-![Pinecone](https://img.shields.io/badge/-Pinecone-000000)
+`n8n` `Docker` `Gemini` `Pinecone` `RAG`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🏠 [Islamabad Housing Price Prediction](https://github.com/Shell-aurum/Regression-Model-Trained-on-Housing-Data-Set-of-Islamabad)
+#### 🏠 [Islamabad Housing Price Prediction](https://github.com/Shell-aurum/Regression-Model-Trained-on-Housing-Data-Set-of-Islamabad)
 **Regression on real Islamabad real-estate data**
 
-- 🧹 EDA, feature engineering and outlier mitigation
-- ⚖️ Benchmarked **Linear, Ridge and Lasso** regression
-- 🎯 **R² = 0.78 · RMSE = 22.1M PKR** on the test set
+- EDA, feature engineering, outlier mitigation
+- Benchmarked **Linear, Ridge and Lasso**
+- **R² = 0.78 · RMSE = 22.1M PKR**
 
-![Scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?logo=pandas&logoColor=white)
+`Python` `scikit-learn` `Pandas` `NumPy`
 
 </td>
 <td width="50%" valign="top">
 
-### 🎯 [Career Lens](https://github.com/Shell-aurum/Career-Lens)
-**AI career guidance platform (team of 4)**
+#### 🎯 [Career Lens](https://github.com/Shell-aurum/Career-Lens)
+**AI career guidance platform · team of 4**
 
-I directed the **AI engine integration** and wrote the functional requirements and **Figma prototypes** that kept the team aligned.
+Directed the **AI engine integration**; wrote the functional requirements and Figma prototypes.
 
-- 🔎 Semantic job matching with embeddings + ChromaDB
-- 📄 ATS-style resume evaluation
-- 💬 RAG career-coach chatbot (Django)
+- Semantic job matching (embeddings + ChromaDB)
+- ATS-style resume evaluation
+- RAG career-coach chatbot
 
-![Django](https://img.shields.io/badge/-Django-092E20?logo=django&logoColor=white)
-![Figma](https://img.shields.io/badge/-Figma-F24E1E?logo=figma&logoColor=white)
+`Django` `ChromaDB` `RAG` `Figma`
 
 </td>
 </tr>
 <tr>
 <td colspan="2" valign="top">
 
-### 🎬 [Movies Data Manager](https://github.com/Shell-aurum/Movies-Data-Manager-Using-Data-Structures)
-**IMDb-5000 search & recommendation engine, written with zero STL**
+#### 🎬 [Movies Data Manager](https://github.com/Shell-aurum/Movies-Data-Manager-Using-Data-Structures)
+**IMDb-5000 search & recommendation engine, built with zero STL**
 
-AVL tree index (O(log n) search) · custom hash table · weighted similarity graph for recommendations · BFS "six degrees" movie connections · custom queue and linked list, all in **C++17**.
+AVL tree index (O(log n) search) · custom hash table · weighted similarity graph · BFS "six degrees" connections · custom queue and linked list.
 
-![C++](https://img.shields.io/badge/-C++17-00599C?logo=cplusplus&logoColor=white)
-![DSA](https://img.shields.io/badge/-AVL%20%7C%20Graph%20%7C%20Hashing%20%7C%20BFS-orange)
+`C++17` `AVL` `Graphs` `Hashing` `BFS`
 
 </td>
 </tr>
@@ -167,9 +148,49 @@ AVL tree index (O(log n) search) · custom hash table · weighted similarity gra
 
 ---
 
-## 📊 GitHub Dashboard
+## ✦ GitHub at a Glance
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Shell-aurum&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true&include_all_commits=true" />
-<img height="180"
+![Followers](https://img.shields.io/github/followers/Shell-aurum?style=for-the-badge&logo=github&logoColor=14B8A6&labelColor=0F172A&color=14B8A6)
+![Repos](https://img.shields.io/badge/Public_Repos-7-14B8A6?style=for-the-badge&logo=bookstack&logoColor=14B8A6&labelColor=0F172A)
+![Stars](https://img.shields.io/github/stars/Shell-aurum/Career-Lens?style=for-the-badge&logo=starship&logoColor=14B8A6&labelColor=0F172A&color=14B8A6&label=Career-Lens%20Stars)
+![Last Commit](https://img.shields.io/github/last-commit/Shell-aurum/Career-Lens?style=for-the-badge&logo=git&logoColor=14B8A6&labelColor=0F172A&color=14B8A6)
+
+![Profile Views](https://komarev.com/ghpvc/?username=Shell-aurum&label=Profile+Views&color=14B8A6&style=for-the-badge&labelColor=0F172A)
+
+</div>
+
+---
+
+## ✦ Education & Experience
+
+| | |
+|:--|:--|
+| 🎓 **B.S. Data Science** · FAST NUCES, Islamabad | Aug 2024 – Jun 2028 · CGPA 3.32 / 4.0 |
+| 🧑‍🏫 **Lab Demonstrator, Data Structures & Algorithms** | Jan 2026 – Present · 30+ students · C++ |
+| 📜 **Machine Learning Specialization** | DeepLearning.AI × Stanford (Coursera) · 2026 |
+
+---
+
+## ✦ Currently
+
+| 🔭 Building | 🌱 Learning | 🎯 Next |
+|:--|:--|:--|
+| SHAP / LIME validation in TeleXAI | Deep learning & ML theory | ML / Data Science internship |
+| RAG + automation pipelines | Algorithm design & analysis | Live demos for my projects |
+
+---
+
+<div align="center">
+
+### Let's build something together
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-arsum--ullah-0F172A?style=for-the-badge&logo=linkedin&logoColor=14B8A6)](https://www.linkedin.com/in/arsum-ullah-a11245292/)
+[![Email](https://img.shields.io/badge/Email-ullaharsum%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=14B8A6)](mailto:ullaharsum@gmail.com)
+
+*"Trust the model only after you've tried to break it."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:14B8A6,100:0F172A&height=110&section=footer" width="100%"/>
+
+</div>
