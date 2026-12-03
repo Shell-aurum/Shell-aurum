@@ -1,10 +1,10 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Shell-aurum&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%7C%20Data%20Structures%20%7C%20Machine%20Learning%20%7C%20Full-Stack&descAlignY=60&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Arsum%20Ullah&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%7C%20Machine%20Learning%20%7C%20Explainable%20AI%20%7C%20RAG&descAlignY=60&descSize=17" width="100%"/>
 
 <a href="https://github.com/Shell-aurum">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+a+CS+student+from+Pakistan;I+build+AI-powered+products+%F0%9F%A4%96;I+love+algorithms+%26+data+structures+%E2%9A%A1;Turning+datasets+into+decisions+%F0%9F%93%8A" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=750&lines=Data+Science+student+%40+FAST+NUCES+Islamabad;Building+explainable+ML+%26+RAG+systems+%F0%9F%A4%96;Lab+Demonstrator+for+Data+Structures+%26+Algorithms+%E2%9A%A1;Turning+messy+data+into+trustworthy+decisions+%F0%9F%93%8A" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -20,24 +20,24 @@
 ## 👨‍💻 About Me
 
 ```python
-class Developer:
+class ArsumUllah:
     def __init__(self):
-        self.name     = "Shell-aurum"
-        self.role     = "Computer Science Student"
-        self.location = "Pakistan 🇵🇰"
-        self.focus    = ["AI / RAG Systems", "Data Structures & Algorithms",
-                         "Machine Learning", "Full-Stack Web"]
-        self.learning = ["Design & Analysis of Algorithms", "LLM Applications", "Data Visualization"]
-        self.goal     = "Build products that solve real problems"
+        self.degree   = "B.S. Data Science, FAST NUCES Islamabad (2024-2028)"
+        self.job      = "Lab Demonstrator, Data Structures & Algorithms"
+        self.location = "Islamabad, Pakistan 🇵🇰"
+        self.focus    = ["Explainable AI", "Predictive Maintenance",
+                         "RAG & LLM Pipelines", "Applied Machine Learning"]
+        self.studying = "ML Specialization (DeepLearning.AI x Stanford)"
+        self.mindset  = "Audit the data before trusting the model"
 
     def say_hi(self):
-        print("Let's build something great together!")
+        print("Open to internships, research & collaborations!")
 ```
 
-- 🔭 Building **AI-driven** apps with RAG, embeddings and vector search
-- 🧠 Implementing data structures **from scratch** (AVL trees, hash tables, graphs, custom queues)
-- 📊 Training ML models on **real-world local datasets**
-- 🤝 Open to collaborations, internships and open-source work
+- 🔬 Building **explainable ML** systems, validating SHAP/LIME explanations against known root causes
+- 🤖 Designing **RAG pipelines** with Gemini + Pinecone and self-hosted automation (n8n, Docker)
+- 🧑‍🏫 Teaching **30+ undergrads** trees, graphs, hash tables, DP and recursion in C++
+- 🐞 I debug my own results: finding leakage and label noise took one model from **0.527 → 0.836 PR-AUC**
 
 ---
 
@@ -49,30 +49,32 @@ class Developer:
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-**Frameworks & Libraries**
+**ML / AI**
 
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-02A676?style=for-the-badge)
+![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+
+**Data & Analytics**
+
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
-**AI & Data**
+**Tools & Platforms**
 
-![HuggingFace](https://img.shields.io/badge/Sentence_Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge)
-![LLM](https://img.shields.io/badge/LLM_APIs-RAG-8A2BE2?style=for-the-badge)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-
-**Tools**
-
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge)
+![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 </div>
@@ -85,67 +87,79 @@ class Developer:
 <tr>
 <td width="50%" valign="top">
 
-### 🎯 [Career-Lens](https://github.com/Shell-aurum/Career-Lens)
-**AI-driven job discovery & resume intelligence platform**
+### 📡 [TeleXAI](https://github.com/Shell-aurum/TeleXAI)
+**Explainable predictive maintenance for 5G networks**
 
-Semantic job matching, ATS resume scoring and a RAG-powered career coach, all inside a Django client-server architecture.
+Synthetic 5G telemetry simulator (15 towers, 60 days, 21,600 rows) with four injected failure modes and known ground-truth causes.
 
-- 🔎 Vector search with **ChromaDB** + `all-MiniLM-L6-v2` embeddings
-- 📄 PDF parsing & skill extraction pipeline
-- 🤖 Context-aware **RAG chatbot** via LLM API
-- 🎨 Tailwind CSS frontend
+- 🧬 **95 engineered** time-series features
+- 🏁 LightGBM vs XGBoost vs Random Forest, leakage-safe chronological split
+- 📈 **0.836 PR-AUC · 0.769 recall** (LightGBM)
+- 🔍 Found and fixed a leakage bug + label noise: PR-AUC **0.527 → 0.836**
+- 🧠 Validating **SHAP / LIME** explanations against injected root causes
 
-![Django](https://img.shields.io/badge/-Django-092E20?logo=django&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/-ChromaDB-FF6F61)
-![Tailwind](https://img.shields.io/badge/-Tailwind-38B2AC?logo=tailwind-css&logoColor=white)
+![LightGBM](https://img.shields.io/badge/-LightGBM-02A676)
+![SHAP](https://img.shields.io/badge/-SHAP%20%7C%20LIME-blueviolet)
 
 </td>
 <td width="50%" valign="top">
 
-### 🎬 [Movies Data Manager](https://github.com/Shell-aurum/Movies-Data-Manager-Using-Data-Structures)
-**Movie search & recommendation engine, built with zero STL**
+### 🤖 Autonomous AI Content Pipeline
+**Self-hosted RAG pipeline that curates & publishes tech content**
 
-Manages the IMDb 5000 dataset with every data structure written from scratch in C++.
+End-to-end automation that curates, generates and publishes to LinkedIn and X on a schedule, with no manual curation.
 
-- 🌳 **AVL Tree** index: O(log n) title search
-- ⚡ **Hash Table** for instant actor lookup
-- 🕸️ **Weighted graph** recommendations (director/genre similarity)
-- 🧭 **BFS** "six degrees" path between movies
-- 🚀 ~95% graph-build cost cut via a fail-fast heuristic
+- 🐳 Self-hosted with **Docker + n8n**
+- 🧠 **RAG** with Gemini LLM + Pinecone vector DB
+- 🔄 Scheduled API integrations, fully orchestrated
 
-![C++](https://img.shields.io/badge/-C++17-00599C?logo=cplusplus&logoColor=white)
-![DSA](https://img.shields.io/badge/-AVL%20%7C%20Graph%20%7C%20Hashing-orange)
+![n8n](https://img.shields.io/badge/-n8n-EA4B71?logo=n8n&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
+![Pinecone](https://img.shields.io/badge/-Pinecone-000000)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🏠 [Islamabad Housing Price Regression](https://github.com/Shell-aurum/Regression-Model-Trained-on-Housing-Data-Set-of-Islamabad)
-**ML model for predicting Islamabad property prices**
+### 🏠 [Islamabad Housing Price Prediction](https://github.com/Shell-aurum/Regression-Model-Trained-on-Housing-Data-Set-of-Islamabad)
+**Regression on real Islamabad real-estate data**
 
-Regression model trained on a real Islamabad housing dataset.
+- 🧹 EDA, feature engineering and outlier mitigation
+- ⚖️ Benchmarked **Linear, Ridge and Lasso** regression
+- 🎯 **R² = 0.78 · RMSE = 22.1M PKR** on the test set
 
-- 📈 Data cleaning, feature engineering & model training
-- 🧪 Model evaluation and prediction
-
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
-![ML](https://img.shields.io/badge/-Machine%20Learning-ff69b4)
+![Scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?logo=scikit-learn&logoColor=white)
+![Pandas](https://img.shields.io/badge/-Pandas-150458?logo=pandas&logoColor=white)
 
 </td>
 <td width="50%" valign="top">
 
-### 📡 [TeleXAI](https://github.com/Shell-aurum/TeleXAI)
-**Explainable-AI project in Python**
+### 🎯 [Career Lens](https://github.com/Shell-aurum/Career-Lens)
+**AI career guidance platform (team of 4)**
 
-*(Replace this line with a one-sentence summary of what TeleXAI does.)*
+I directed the **AI engine integration** and wrote the functional requirements and **Figma prototypes** that kept the team aligned.
 
-- ✨ Key feature 1
-- ✨ Key feature 2
+- 🔎 Semantic job matching with embeddings + ChromaDB
+- 📄 ATS-style resume evaluation
+- 💬 RAG career-coach chatbot (Django)
 
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
-![XAI](https://img.shields.io/badge/-AI-blueviolet)
+![Django](https://img.shields.io/badge/-Django-092E20?logo=django&logoColor=white)
+![Figma](https://img.shields.io/badge/-Figma-F24E1E?logo=figma&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🎬 [Movies Data Manager](https://github.com/Shell-aurum/Movies-Data-Manager-Using-Data-Structures)
+**IMDb-5000 search & recommendation engine, written with zero STL**
+
+AVL tree index (O(log n) search) · custom hash table · weighted similarity graph for recommendations · BFS "six degrees" movie connections · custom queue and linked list, all in **C++17**.
+
+![C++](https://img.shields.io/badge/-C++17-00599C?logo=cplusplus&logoColor=white)
+![DSA](https://img.shields.io/badge/-AVL%20%7C%20Graph%20%7C%20Hashing%20%7C%20BFS-orange)
 
 </td>
 </tr>
@@ -158,52 +172,4 @@ Regression model trained on a real Islamabad housing dataset.
 <div align="center">
 
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=Shell-aurum&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true&include_all_commits=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shell-aurum&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=6" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Shell-aurum&theme=tokyonight&hide_border=true&background=0d1117" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Shell-aurum&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" width="100%"/>
-
-</div>
-
-<details>
-<summary>🏆 <b>Trophies</b> (click to expand)</summary>
-<br/>
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=Shell-aurum&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-</details>
-
----
-
-## 🧠 What I'm Working On
-
-| 🔭 Now | 🌱 Learning | 🎯 Next |
-|--------|-------------|---------|
-| RAG & LLM applications | Algorithm design & analysis | Deploying Career-Lens live |
-| ML on local datasets | Data visualization | Open-source contributions |
-| Clean, documented repos | System design | Internship-ready portfolio |
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@example.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-00D4FF?style=for-the-badge&logo=google-chrome&logoColor=white)](https://YOUR-PORTFOLIO.com)
-
-<br/>
-
-*"First, solve the problem. Then, write the code."* 💡
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
-
-</div>
+<img height="180"
